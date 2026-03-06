@@ -57,7 +57,6 @@ I AM A SMALL BOY CHAT BOT/
 ## Example Questions
 
 - What is AI?
-- What courses does XAL offer?
 - What is your phone number?
 - Explain Python programming
 
